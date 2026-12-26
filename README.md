@@ -9,7 +9,8 @@ html,css and bootstrap.
 I have used the below images tocreate webpage:
 
 
-holi-image:  https://www.holifestival.org/images/Festival-of-Colours-1.jpg
+holi-image:  https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyiyOxy5L9M7bbfX7UmlTX-9GGVAc6wNkYVmM0CT7RLg&s=10
+    
  
  watergun-image:  https://cdn.fcglcdn.com/brainbees/images/products/583x720/10884375a.webp
 
