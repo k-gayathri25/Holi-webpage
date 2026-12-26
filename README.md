@@ -1,6 +1,6 @@
 # Holi-webpage
 
-This is my first webpage.This website includes a holi tools  with a specified rate.
+This is my first webpage.This website includes a holi festival tools  with a specified rate.
 
 
 The Technologies used are:
